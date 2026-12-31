@@ -6,9 +6,10 @@ This script showcases more sophisticated usage patterns including
 custom configurations, complex formatting, and practical applications.
 """
 
-from keytyper import KeyTyper
-import time
 import random
+import time
+
+from keytyper import KeyTyper
 
 
 def simulate_loading():

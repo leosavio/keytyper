@@ -37,7 +37,7 @@ jobs:
       - name: install
         run: |
           python -m pip install --upgrade pip
-          python -m pip install -e . pytest pytest-cov pytest-mock flake8 "black==26.10.1" mypy
+          python -m pip install -e . pytest pytest-cov pytest-mock flake8 "black==26.10.1" "isort==9.0.2" mypy
 
       - name: flake8
         run: |
@@ -47,6 +47,10 @@ jobs:
 
       - name: black
         run: black --check keytyper tests examples
+
+      - name: isort
+        # profile = "black" in pyproject.toml keeps both tools in agreement
+        run: isort --check-only --diff keytyper tests examples
 
       - name: mypy
         run: mypy keytyper

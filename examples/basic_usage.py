@@ -6,8 +6,9 @@ This script demonstrates the fundamental features of KeyTyper including
 typing effects, colors, formatting, and convenience methods.
 """
 
-from keytyper import KeyTyper
 import time
+
+from keytyper import KeyTyper
 
 
 def main():

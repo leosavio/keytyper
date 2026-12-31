@@ -15,11 +15,11 @@ We cannot use keyboard lib because it has known compatibility issues on macOS,
 especially with newer Python versions and Apple Silicon Macs.
 """
 
-import time
-import random
-import platform
-import sys
 import os
+import platform
+import random
+import sys
+import time
 
 
 class KeyTyper:

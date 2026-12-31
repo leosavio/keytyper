@@ -50,6 +50,7 @@ dev = [
     "pytest>=6.0",
     "pytest-cov>=2.0",
     "black>=21.0",
+    "isort>=9.0.2",
     "flake8>=3.8",
     "mypy>=0.800",
     "twine>=3.0",
@@ -89,6 +90,9 @@ extend-exclude = '''
   | dist
 )/
 '''
+
+[tool.isort]
+profile = "black"
 
 [tool.pytest.ini_options]
 minversion = "6.0"
