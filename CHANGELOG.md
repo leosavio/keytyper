@@ -5,6 +5,19 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.1.1] - 2026-12-31
+
+No change in behavior for users: the library works exactly as in 0.1.0. The only changes inside
+the package are the version number and the order of the standard-library imports in
+`keytyper/keytyper.py`.
+
+### Development
+- isort with the black profile (`[tool.isort]` in `pyproject.toml`), checked in CI and in
+  `tox -e isort`; imports sorted in the library, the tests and the examples.
+- `tox -e docs` and the Sphinx development packages removed: the repository has no `docs/`.
+- Development dependency floors raised and `astral-sh/setup-uv` 10.4.2 in the release workflow
+  (Dependabot).
+
 ## [0.1.0] - 2026-11-27
 
 First release on PyPI.
