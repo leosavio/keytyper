@@ -2,12 +2,13 @@
 Tests for KeyTyper library.
 """
 
-import pytest
+import os
 import platform
 import sys
-import os
-from unittest.mock import patch, MagicMock
 from io import StringIO
+from unittest.mock import MagicMock, patch
+
+import pytest
 
 from keytyper import KeyTyper
 
