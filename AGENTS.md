@@ -20,11 +20,18 @@ formatação, sem dependências (só a biblioteca padrão). Publicada no PyPI co
 
 ## Estado atual
 
-> Última atualização: 2026-11-27
+> Última atualização: 2026-12-31
 
-Primeira publicação no PyPI (0.1.0) preparada: empacotamento só no `pyproject.toml`, Python
-3.11+, workflows com actions fixadas por SHA e Trusted Publishing pela conta `leosavio` (pending
-publishers no PyPI e no TestPyPI). Acompanhamento: leosavio/leosavio-org#91.
+- **v0.1.0 no PyPI** (2026-11-27), por Trusted Publishing e com attestation PEP 740, pela conta
+  `leosavio`. Os tokens de 2025 foram revogados e os secrets apagados em 2026-11-28.
+- **2026-12-31:** mergeados os PRs do Dependabot #3 (`setup-uv` 10.4.2, `9ca41b6`) e #2 (pisos do
+  `requirements-dev.txt`, `d08c202`). Sem release: nada muda para quem instala. `main` verde
+  (Linux 3.11–3.15, macOS, Windows, zizmor, CodeQL); nenhum alerta aberto de CodeQL ou Dependabot.
+- **Python 3.15 local:** use `uv` recente. O 0.11.8 só oferece o `3.15.0a8`, em que `black`,
+  `mypy` e `pytest` quebram ao importar.
+- **Fora do CI:** `isort` (usado em `tox -e format` e no pre-commit) acusa 4 arquivos, já antes do
+  bump; `flake8` reporta E501 e E722 sem falhar o build.
+- Acompanhamento: leosavio/leosavio-org#91. Decisão P2 (org própria) é do operador.
 
 ## Comandos
 
