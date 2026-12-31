@@ -14,7 +14,7 @@ formatação, sem dependências (só a biblioteca padrão). Publicada no PyPI co
 |---|---|---|
 | Código | `keytyper/keytyper.py`, `keytyper/__init__.py` (`__version__`) | Python 3.11–3.15, tipado (`py.typed`) |
 | Empacotamento | `pyproject.toml` (setuptools ≥ 77, licença SPDX `MIT`) | sem `setup.py` |
-| Testes | `tests/` (pytest), `.github/workflows/test.yml` | Linux 3.11–3.15, macOS e Windows 3.15; flake8, black 26.10.1, isort 9.0.2 (perfil black), mypy |
+| Testes | `tests/` (pytest), `.github/workflows/test.yml` | Linux 3.11–3.15, macOS e Windows 3.15; flake8, black, isort (perfil black) fixados em `requirements-lint.txt`, mypy |
 | Release | `.github/workflows/publish.yml` (tag `v*`) | versão da tag confere com o `pyproject.toml`; build com `uv build`, `twine check`, instalação em 3 SOs × 2 Pythons, Trusted Publishing (`testpypi` para `-rc.N`, `pypi` para a final), release no GitHub com os mesmos arquivos |
 | Segurança | `.github/workflows/security.yml` (zizmor), `.github/dependabot.yml`, settings do repo | CodeQL, Dependabot, secret scanning e push protection pelas settings |
 
@@ -27,13 +27,13 @@ formatação, sem dependências (só a biblioteca padrão). Publicada no PyPI co
   `setup-uv` 10.4.2. Trusted Publishing com attestation PEP 740, conta `leosavio`.
 - **v0.1.0** (2026-11-27): primeira versão no PyPI. Os tokens de 2025 foram revogados e os
   secrets apagados em 2026-11-28.
-- **Lint:** `isort` com `profile = "black"` no `pyproject.toml`, checado no CI (`test.yml`) e no
-  `tox -e isort`. O ambiente `tox -e docs` e o Sphinx saíram (não há `docs/`). O `flake8` do CI
-  só falha em E9/F63/F7/F82; E501 e E722 aparecem sem falhar o build.
+- **Lint:** black, isort e flake8 fixados em `requirements-lint.txt` (o Dependabot de pip
+  acompanha), instalado pelo `test.yml` e pelos ambientes `flake8`, `black`, `isort` e `format`
+  do tox; isort com `profile = "black"`. O flake8 do CI e do `tox -e flake8` só falha em
+  E9/F63/F7/F82; ficam conhecidos, sem falhar o build, 1 E501 e 1 E722 em `keytyper/`.
+  O `tox -e docs`, o Sphinx e o pre-commit saíram: CI e tox são a fonte dos checks.
 - **Python 3.15 local:** use `uv` recente (`uvx --from uv==0.14.0 uv ...`). O 0.11.8 só oferece
   o `3.15.0a8`, em que `black`, `mypy` e `pytest` quebram ao importar.
-- **Fora do Dependabot:** os `rev` do `.pre-commit-config.yaml` (black 23.3.0, isort 5.12.0,
-  mypy 1.3.0) e as versões fixadas no `test.yml` (black 26.10.1, isort 9.0.2).
 - Acompanhamento: leosavio/leosavio-org#91. P2: conta pessoal por enquanto (operador, 2026-12-31).
 
 ## Comandos

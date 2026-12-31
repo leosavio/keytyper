@@ -1,0 +1,4 @@
+# Lint tools, pinned: installed by .github/workflows/test.yml and by tox; Dependabot (pip) bumps them.
+black==26.12.0
+flake8==7.5.0
+isort==9.0.2
