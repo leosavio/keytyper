@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "keytyper"
-version = "0.1.0"
+version = "0.1.1"
 description = "A powerful, cross-platform Python library for creating beautiful terminal output with typing effects, colors, and formatting"
 readme = "README.md"
 license = "MIT"

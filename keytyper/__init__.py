@@ -17,12 +17,12 @@ Features:
 
 Author: Leonardo Savio Ferreira
 License: MIT
-Version: 0.1.0
+Version: 0.1.1
 """
 
 from .keytyper import KeyTyper
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 __author__ = "Leonardo Savio Ferreira"
 __email__ = "leosavio@leosavio.com"
 __license__ = "MIT"
