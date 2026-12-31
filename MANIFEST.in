@@ -10,6 +10,7 @@ include CHANGELOG.md
 # Include requirements
 include requirements.txt
 include requirements-dev.txt
+include requirements-lint.txt
 
 # Include configuration files
 include pyproject.toml

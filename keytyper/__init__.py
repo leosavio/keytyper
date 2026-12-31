@@ -17,7 +17,6 @@ Features:
 
 Author: Leonardo Savio Ferreira
 License: MIT
-Version: 0.1.1
 """
 
 from .keytyper import KeyTyper
